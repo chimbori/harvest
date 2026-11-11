@@ -1,3 +1,3 @@
 module chimbori.dev/harvest
 
-go 1.23.5
+go 1.27.4
